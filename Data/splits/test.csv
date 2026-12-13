@@ -1,0 +1,181 @@
+image_path,mask_path,label
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20040.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_art00097_art00049_11758.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_art00097_art00049_11758_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30256.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10197.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10213.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_nat10131_nat10124_11906.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_nat10131_nat10124_11906_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_B_nat10165_nat10164_12100.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_B_nat10165_nat10164_12100_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_ani10113_ani10119_11623.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_ani10113_ani10119_11623_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_nat00048_nat00053_11076.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_nat00048_nat00053_11076_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30225.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_cha00022_arc00097_00342.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_cha00022_arc00097_00342_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30082.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00021.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20061.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_nat00034_cha00096_00648.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_nat00034_cha00096_00648_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20031.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10103.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRD_M_N_txt00068_txt00065_10136.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRD_M_N_txt00068_txt00065_10136_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_N_ani00017_ani00010_10216.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_N_ani00017_ani00010_10216_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_B_art20030_art20032_02494.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_B_art20030_art20032_02494_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_nat00009_cha00062_11395.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_nat00009_cha00062_11395_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30018.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00042.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_art00067_nat00059_11805.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_art00067_nat00059_11805_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_L_O_sec00062_nat00083_00083.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_L_O_sec00062_nat00083_00083_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_nat10165_nat10164_12099.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_nat10165_nat10164_12099_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30194.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_art00067_art00092_11808.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_art00067_art00092_11808_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_nat10163_sec00097_12089.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_nat10163_sec00097_12089_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00059.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30011.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30199.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20029.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRD_S_N_sec00005_sec00003_00025.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRD_S_N_sec00005_sec00003_00025_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20024.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10175.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10123.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_art00003_cha00028_01427.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_art00003_cha00028_01427_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_N_arc20042_arc20039_01495.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_N_arc20042_arc20039_01495_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30261.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_txt00077_txt00082_11295.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_txt00077_txt00082_11295_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10166.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00100.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_txt00049_txt00059_10367.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_txt00049_txt00059_10367_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00002.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_N_ani10174_ani10173_12454.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_N_ani10174_ani10173_12454_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30178.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_sec10001_arc00020_20006.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_sec10001_arc00020_20006_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_cha10141_cha00086_12234.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_cha10141_cha00086_12234_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_N_ani10201_ani10200_12412.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_N_ani10201_ani10200_12412_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_M_N_ani00023_ani00024_10205.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_M_N_ani00023_ani00024_10205_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30092.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30104.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10139.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NND_M_B_sec00077_txt00065_10388.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NND_M_B_sec00077_txt00065_10388_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10116.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20049.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_ani00087_ani00081_10104.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_ani00087_ani00081_10104_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30211.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_cha10137_art00021_12210.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_cha10137_art00021_12210_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_S_N_art00011_art00014_11841.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_S_N_art00011_art00014_11841_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_B_nat10153_ani00001_12136.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_B_nat10153_ani00001_12136_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30050.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_txt00060_txt00062_10183.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_txt00060_txt00062_10183_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NND_S_N_txt00062_txt00083_10824.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NND_S_N_txt00062_txt00083_10824_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20025.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_nat10166_nat10169_12113.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_nat10166_nat10169_12113_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30195.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30163.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30166.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_arc00065_nat10124_11454.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_arc00065_nat10124_11454_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_nat10149_nat00013_12004.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_nat10149_nat00013_12004_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRD_M_B_sec00001_sec00003_10031.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRD_M_B_sec00001_sec00003_10031_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_arc00054_nat00059_11934.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_arc00054_nat00059_11934_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10153.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30265.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00013.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30213.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00062.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_M_B_nat10139_nat00059_11949_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_ani00069_ani00041_10035.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_ani00069_ani00041_10035_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_art00069_nat00013_11844.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_art00069_nat00013_11844_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_nat00060_nat00099_10570.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_nat00060_nat00099_10570_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_arc00082_nat00099_00302.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_arc00082_nat00099_00302_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20009.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30094.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10117.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_art00099_cha00050_11760.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_art00099_cha00050_11760_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NND_S_B_ind00003_cha00040_00423.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NND_S_B_ind00003_cha00040_00423_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20033.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_art20029_art20034_02336.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_art20029_art20034_02336_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00088.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_nat00084_nat00099_10071.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_nat00084_nat00099_10071_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30133.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30219.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10183.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30147.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_txt00039_txt00041_10828.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_txt00039_txt00041_10828_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20055.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_S_N_nat00094_nat00067_10612.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_S_N_nat00094_nat00067_10612_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_B_ind00029_art00030_20103.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_B_ind00029_art00030_20103_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30069.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30100.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00092.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_ani10118_ani00100_11638.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_ani10118_ani00100_11638_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_txt00065_txt00066_10008.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_txt00065_txt00066_10008_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_sec00015_sec00082_00036.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_sec00015_sec00082_00036_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00086.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_nat20037_nat20042_02240.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_nat20037_nat20042_02240_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00063.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30300.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_nat00004_art00025_11426.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_nat00004_art00025_11426_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30227.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_txt00041_txt00039_10829.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_txt00041_txt00039_10829_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30120.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_M_N_txt00049_txt00050_10374.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_M_N_txt00049_txt00050_10374_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_arc00010_nat00002_00230.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_arc00010_nat00002_00230_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30159.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_nat00033_cha00086_11502.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_nat00033_cha00086_11502_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_cha00093_ani00081_10408.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_cha00093_ani00081_10408_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_ani10120_ani00100_11618.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_ani10120_ani00100_11618_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00099.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_N_ani10199_ani10200_12411.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_N_ani10199_ani10200_12411_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30158.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_ani10205_ani10206_12417.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_ani10205_ani10206_12417_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00033.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_nat10128_nat00086_11538.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_nat10128_nat00086_11538_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10212.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10135.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30274.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30192.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_S_N_sec00042_ani00078_10495.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_S_N_sec00042_ani00078_10495_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30046.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_nat10169_ani00097_12111.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_nat10169_ani00097_12111_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRD_S_N_ani00028_ani00058_00148.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRD_S_N_ani00028_ani00058_00148_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00014.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10111.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_arc00045_arc00046_10084.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_arc00045_arc00046_10084_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30061.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_art00037_txt10112_10108.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_art00037_txt10112_10108_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30151.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20068.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_art00067_nat00013_11804.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_art00067_nat00013_11804_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRD_M_N_arc00037_ani00005_10142.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRD_M_N_arc00037_ani00005_10142_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30030.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_sec00061_sec00097_11694.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_sec00061_sec00097_11694_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NND_M_B_cha00094_cha00095_11445.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NND_M_B_cha00094_cha00095_11445_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_art00069_nat00095_11843.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_art00069_nat00095_11843_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30286.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_txt00054_txt00059_10370.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_txt00054_txt00059_10370_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30079.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30297.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_S_N_art00007_art00008_01197.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_S_N_art00007_art00008_01197_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_arc00096_nat00059_11799.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_arc00096_nat00059_11799_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30157.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_B_sec00091_cha00085_00111.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_B_sec00091_cha00085_00111_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00045.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CNN_S_N_txt00043_txt00051_10378.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CNN_S_N_txt00043_txt00051_10378_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_L_N_cha00074_txt00068_10193.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_L_N_cha00074_txt00068_10193_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30016.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_cha10108_cha00040_11665.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_cha10108_cha00040_11665_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_sec20045_arc20001_02127.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_sec20045_arc20001_02127_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_B_nat00004_nat00095_11488.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_B_nat00004_nat00095_11488_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10218.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_00096.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_arc00030_pla00026_10066.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_arc00030_pla00026_10066_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20065.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30048.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20015.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_cha10186_cha00086_12312.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_cha10186_cha00086_12312_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_S_N_cha10188_cha00086_12306.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_S_N_cha10188_cha00086_12306_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRD_S_O_ani10103_ani10111_10637.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRD_S_O_ani10103_ani10111_10637_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20046.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_CRN_M_N_ani00097_ani00001_10099.tif,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_CRN_M_N_ani00097_ani00001_10099_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10210.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_S_N_ani10218_ani10219_12386.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_S_N_ani10218_ani10219_12386_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_10221.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_30162.jpg,NONE,0
+D:\Image_Forgery_Detection-main\CASIA2\Tp\Tp_D_NNN_M_N_art00023_nat10122_11873.jpg,D:\Image_Forgery_Detection-main\CASIA2\CASIA 2 Groundtruth\Tp_D_NNN_M_N_art00023_nat10122_11873_gt.png,1
+D:\Image_Forgery_Detection-main\CASIA2\Au\Au_ani_20013.jpg,NONE,0

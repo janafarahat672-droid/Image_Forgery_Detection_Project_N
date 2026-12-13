@@ -1,0 +1,4 @@
+Experiment,Threshold_Source,Optimal_Threshold,Test_AUC
+Exp1_RGB_Baseline,Validation_Youden_J,0.0788,0.7917
+Exp3_RGB_ELA,Validation_Youden_J,0.0575,0.8643
+Exp4_RGB_ELA_HP,Validation_Youden_J,0.045,0.8681

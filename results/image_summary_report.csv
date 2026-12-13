@@ -1,0 +1,6 @@
+sample,has_gt_forgery,threshold_used,total_regions,total_tampered_px,total_tampered_pct,is_tampered_pred,prob_max,mean_region_conf,max_region_conf,cm_matches,cm_score
+authentic_sample_1,False,0.045,27,5784,8.82,True,0.1898,0.0569,0.1898,0,0.0
+tampered_sample_1,True,0.045,5,24555,37.47,True,0.9638,0.1454,0.9638,40,11.9
+tampered_sample_2,True,0.045,2,31924,48.71,True,0.7649,0.158,0.7649,40,11.9
+tampered_sample_3,True,0.045,29,28892,44.07,True,0.9577,0.0892,0.9577,40,11.9
+tampered_sample_4,True,0.045,51,2863,4.35,True,0.0858,0.0513,0.0858,10,2.97
